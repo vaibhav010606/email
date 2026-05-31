@@ -8,8 +8,7 @@ app.use(cors());
 app.use(express.json());
 
 const resend = new Resend(process.env.RESEND_API_KEY);
-const fromEmail = process.env.RESEND_FROM_EMAIL || 'onboarding@resend.d
-
+const fromEmail = process.env.RESEND_FROM_EMAIL || 'onboarding@resend
 app.post('/send', async (req, res) => {
   const { to, subject, body, fromName, smtpUser } = req.body;
 
