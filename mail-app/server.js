@@ -13,8 +13,7 @@ app.post('/send', async (req, res) => {
   const { to, subject, body, fromName, smtpUser } = req.body;
 
   if (!to || !subject || !body) {
-    return res.status(400).json({ error: "Missing required fields." });
-  }
+    return res.status(400).json({ error: "Missing required fields." 
 
   try {
     const data = await resend.emails.send({
